@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/top_center_speed_bar"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="top|center_horizontal"
+    android:layout_marginTop="60dp"
+    android:background="#CC111319"
+    android:elevation="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/txt_speed_min"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0.01x"
+        android:textColor="#B3FFFFFF"
+        android:textSize="11sp" />
+
+    <SeekBar
+        android:id="@+id/seek_speed_horizontal"
+        android:layout_width="210dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:max="399"
+        android:progress="99"
+        android:progressTint="#60A5FA"
+        android:thumbTint="#60A5FA" />
+
+    <TextView
+        android:id="@+id/txt_speed_max"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="4.00x"
+        android:textColor="#B3FFFFFF"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/txt_speed_current"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="1.00x"
+        android:textColor="#60A5FA"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+</LinearLayout>
