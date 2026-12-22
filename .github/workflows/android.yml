@@ -35,6 +35,7 @@ jobs:
             gradle wrapper --gradle-version 8.13
           fi
           chmod +x gradlew
+          sed -i 's/error\.errorCodeName/error.getErrorCodeName()/g' app/src/main/java/com/cinematic/app/PlayerActivity.java
           ./gradlew assembleDebug
 
       - name: Upload Debug APK
