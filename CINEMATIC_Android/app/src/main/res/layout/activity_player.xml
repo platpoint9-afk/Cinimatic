@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#09080B">
+    <TextView android:id="@+id/playerTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp" android:paddingVertical="9dp" android:text="CINEMATIC PLAYER"
+        android:textColor="#F7F1F4" android:textStyle="bold" android:textSize="15sp" />
+    <androidx.media3.ui.PlayerView android:id="@+id/playerView"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:background="#000000" app:use_controller="true" app:show_buffering="when_playing"
+        app:surface_type="texture_view" app:resize_mode="fit" />
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+        <LinearLayout android:id="@+id/playerActions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="8dp">
+            <Button android:id="@+id/openVideo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="فتح فيديو" />
+            <Button android:id="@+id/openSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ترجمة" />
+            <Button android:id="@+id/speedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="السرعة 1×" />
+            <Button android:id="@+id/contactSheetButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="لوحة المشاهد" />
+            <Button android:id="@+id/dialogueButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="وضوح الحوار" />
+            <Button android:id="@+id/resumeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="استكمال" />
+            <Button android:id="@+id/translateSubtitleButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ترجمة الترجمة" />
+            <Button android:id="@+id/videoEnhancerButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تحسين الصورة GPU" />
+            <Button android:id="@+id/gestureButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تخصيص الإيماءات" />
+            <Button android:id="@+id/audioModesButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="أوضاع الصوت" />
+            <Button android:id="@+id/sceneFinderButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="بحث المشاهد" />
+            <Button android:id="@+id/librarySearchButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="بحث المكتبة" />
+            <Button android:id="@+id/cinemaModeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="وضع السينما" />
+            <Button android:id="@+id/markIntroButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تحديد المقدمة" />
+            <Button android:id="@+id/skipIntroButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تخطي المقدمة" />
+            <Button android:id="@+id/markOutroButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تحديد النهاية" />
+            <Button android:id="@+id/skipOutroButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تخطي النهاية" />
+            <Button android:id="@+id/shareScreenshotButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="مشاركة آخر لقطة" />
+            <Button android:id="@+id/screenshotButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="لقطة 📷" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <TextView android:id="@+id/playerStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="14dp" android:paddingBottom="8dp" android:text="اختر ملف فيديو للبدء"
+        android:textColor="#BEB3BC" android:textSize="12sp" />
+</LinearLayout>
